@@ -1,8 +1,8 @@
 class Ffpdf < Formula
   desc "Fast PDF form-field extractor and filler"
   homepage "https://github.com/pagebrooks/ffpdf"
-  url "https://github.com/pagebrooks/ffpdf/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "a1c5503d9a53450bb1c0f9f4f332b4f4152bcb9c1cd0b2ec6f7b6b387d0bdd97"
+  url "https://github.com/pagebrooks/ffpdf/archive/refs/tags/v0.1.2.tar.gz"
+  sha256 "7bbd65c08370133ca486e3a5f66d60672c496b3bace44d88200a0aa2894fc360"
   license "Apache-2.0"
   head "https://github.com/pagebrooks/ffpdf.git", branch: "main"
 
