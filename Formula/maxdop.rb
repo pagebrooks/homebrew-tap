@@ -16,7 +16,7 @@
 class Maxdop < Formula
   desc "T-SQL formatter that runs in CI and verifies its own output"
   homepage "https://github.com/pagebrooks/maxdop"
-  version "0.1.4"
+  version "0.2.0"
   license "MIT"
 
   livecheck do
@@ -26,12 +26,12 @@ class Maxdop < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/pagebrooks/maxdop/releases/download/v0.1.4/maxdop-0.1.4-osx-arm64.tar.gz"
-      sha256 "42ee00020f160ede51bd4d170773a4d41cbbcd63bf21ae9d775046c4f656982d"
+      url "https://github.com/pagebrooks/maxdop/releases/download/v0.2.0/maxdop-0.2.0-osx-arm64.tar.gz"
+      sha256 "10efc22b8d1f37ba4488014da13df85ca8317d954e7fde6c0d9d095d518c7d5a"
     end
     on_intel do
-      url "https://github.com/pagebrooks/maxdop/releases/download/v0.1.4/maxdop-0.1.4-osx-x64.tar.gz"
-      sha256 "899db98952524afbf334f067f7e8a35e7305a63b5648ef0c1dc8db069a9781a3"
+      url "https://github.com/pagebrooks/maxdop/releases/download/v0.2.0/maxdop-0.2.0-osx-x64.tar.gz"
+      sha256 "b40a13d0cfc3ddd0a0066f77aa6759c4b67e979130abbb3784875047fa1d7075"
     end
   end
 
@@ -39,12 +39,12 @@ class Maxdop < Formula
   # glibc 2.17, which is older than anything Homebrew supports.
   on_linux do
     on_arm do
-      url "https://github.com/pagebrooks/maxdop/releases/download/v0.1.4/maxdop-0.1.4-linux-arm64.tar.gz"
-      sha256 "006d95747d42438faebe9f1b02a538d98a656190265e5006d1ab6c46637948de"
+      url "https://github.com/pagebrooks/maxdop/releases/download/v0.2.0/maxdop-0.2.0-linux-arm64.tar.gz"
+      sha256 "bd80bcfb6fb207c0d3fcb1d2038b4f71bad9d9c81b6148dfd6a39570d062233c"
     end
     on_intel do
-      url "https://github.com/pagebrooks/maxdop/releases/download/v0.1.4/maxdop-0.1.4-linux-x64.tar.gz"
-      sha256 "5e920579301ec1b98287cace6533f1c02843af145cb9eae8a425eee9b887ba14"
+      url "https://github.com/pagebrooks/maxdop/releases/download/v0.2.0/maxdop-0.2.0-linux-x64.tar.gz"
+      sha256 "1e9e761b47fb4f9176cb0176d159aee60acea9ecd440f2a0b085336cd1061454"
     end
   end
 
